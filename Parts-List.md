@@ -7,7 +7,7 @@ The following is the parts list used to build the Welcomator hardware.  This pro
 5. [Dual 3W 4Ohm Speakers](https://www.adafruit.com/product/1669)
 6. [Stemedu Mini Infrared PIR Motion Sensors](https://www.amazon.com/dp/B096NVJ439)
 7. Micro SD Card 64MB or greater
-8. (USB SD Card Reader)[https://www.amazon.com/Vanja-Adapter-Portable-Memory-Reader/dp/B00W02VHM6]
+8. [USB SD Card Reader](https://www.amazon.com/Vanja-Adapter-Portable-Memory-Reader/dp/B00W02VHM6)
 
 Optional But Nice to Have
 
