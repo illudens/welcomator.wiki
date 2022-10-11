@@ -7,3 +7,8 @@ The following is the parts list used to build the Welcomator hardware.  This pro
 5. [Dual 3W 4Ohm Speakers](https://www.adafruit.com/product/1669)
 6. [Stemedu Mini Infrared PIR Motion Sensors](https://www.amazon.com/dp/B096NVJ439)
 
+Optional But Nice to Have
+
+7. [22AWG Multistrand Wire Assortment](https://www.amazon.com/gp/product/B01LH1FR6M)
+8. [2.5mm JST SM Connector Assortment](https://www.amazon.com/dp/B074LVGVTY)
+9. [Pin Crimping Tool](https://www.amazon.com/dp/B0B9WC81VS)
